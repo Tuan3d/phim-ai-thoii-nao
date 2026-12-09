@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Phim AI Thốii Não</title>
+<meta name="description" content="Phim AI Thốii Não – xem phim AI ngắn.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a href="./" class="logo">Phim AI <span>Thốii Não</span></a>
+    <nav><a href="#xem">Xem</a><a href="#gioi-thieu">Giới thiệu</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="xem">
+    <div class="player">
+      <video src="video.mp4" controls preload="metadata" playsinline></video>
+    </div>
+    <h1>Tập 1</h1>
+    <p class="meta">Phim AI · Tiếng Việt</p>
+  </section>
+
+  <section id="gioi-thieu" class="about">
+    <h2>Giới thiệu</h2>
+    <p>Phim ngắn được tạo bằng AI. Xem cho vui, đừng suy nghĩ nhiều.</p>
+  </section>
+</main>
+
+<footer class="wrap foot">© <span id="y"></span> Phim AI Thốii Não</footer>
+<script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>
